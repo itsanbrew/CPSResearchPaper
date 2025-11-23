@@ -1,0 +1,6 @@
+name,party,term,KMT-PR similarity score,KMT-Local similarity score,DPP-PR similarity score,DPP-Local similarity score,KMT_PR_higher_than_SMP,DPP_PR_higher_than_SMP
+周倪安,4.0,8,0.51,0.5037,0.3894,0.3522,Yes,Yes
+林世嘉,4.0,8,0.5466,0.5418,0.6513,0.7202,Yes,No
+葉津鈴,4.0,8,0.4542,0.4495,0.46,0.415,Yes,Yes
+賴振昌,4.0,8,0.4913,0.4862,0.4021,0.3581,Yes,Yes
+黃文玲,4.0,8,0.4641,0.4597,0.7283,0.7795,Yes,No
